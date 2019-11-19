@@ -1,3 +1,1 @@
-# OwlServer
-
-Windows service to output eowl energy meter data over socket.
+Windows service to output eowl energy meter data over socket. Is based on Paul Austen's work here: https://sourceforge.net/projects/electricowl/
